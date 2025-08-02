@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Estilos globales adicionales */
+body {
+  @apply bg-white text-gray-800 leading-relaxed antialiased;
+  font-family: 'Inter', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2, h3 {
+  @apply font-bold text-gray-900;
+}
+
+a {
+  @apply text-blue-600 hover:underline;
+}
+
+section {
+  @apply py-12 px-4 md:px-8 lg:px-16;
+}
+
+.container {
+  @apply max-w-7xl mx-auto;
+}

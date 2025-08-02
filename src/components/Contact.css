@@ -1,0 +1,18 @@
+.contact-section {
+  background-color: #f9fafb; /* gris muy claro, casi blanco */
+  color: #1e3a8a; /* azul oscuro para el texto */
+}
+
+
+.contact-link {
+  font-size: 1.2rem;
+  cursor: pointer;
+  color: #1e3a8a; /* azul oscuro */
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.contact-link svg {
+  color: #1e3a8a;
+  transition: color 0.3s ease;
+}
